@@ -1,0 +1,6 @@
+source: sample/sales_messy.csv
+output: sample/sales_cleaned.xlsx
+rows kept: 6
+header: 7 columns -> date, customer_name, sku, region, qty, unit_price, total
+rows: dropped 2 blank, 1 duplicate
+column types: date=date, customer_name=text, sku=text, region=text, qty=number, unit_price=number, total=number

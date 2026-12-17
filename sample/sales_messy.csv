@@ -1,0 +1,10 @@
+  Date , Customer Name , SKU , Region , Qty , Unit Price , Total 
+2026-11-02,  acme corp ,A-100,North,2,"$1,250.00","$2,500.00"
+2026-11-02,acme corp,A-100,North,2,"$1,250.00","$2,500.00"
+11/05/2026,Blue Sky LLC,A-204,South,5,"$89.50","$447.50"
+
+
+05.11.2026,Blue Sky LLC,A-204,South,1,"$89.50","$89.50"
+2026-11-07,"Chen Trader",B-010,East,, "$320.00" ,"$320.00"
+2026-11-09,  DeltaWorks ,B-010,West,10,"$320.00","$3,200.00"
+2026/11/12,Echo Ltd,C-330,North,1,"$45.00","$45.00"
